@@ -2,28 +2,28 @@
 class Ecuafact < Formula
   desc "CLI de facturacion electronica de Ecuafact para Ecuador (SRI)"
   homepage "https://docs.mynexusapi.com/"
-  version "1.1.1"
+  version "1.1.2"
   license "MIT"
 
   on_macos do
     on_arm do
-      url "https://github.com/Ecuanexus/ecuafact-cli/releases/download/v1.1.1/ecuafact-1.1.1-osx-arm64.tar.gz"
-      sha256 "7bd32661ce9e2e5f2f44087f69161836f5efbf156c52b9ec061378c7e9a19a4f"
+      url "https://github.com/Ecuanexus/ecuafact-cli/releases/download/v1.1.2/ecuafact-1.1.2-osx-arm64.tar.gz"
+      sha256 "4323a762d2b26a3d523c0f0bcc4bea14b6d211e2370c908cc4d0b512b6d0921b"
     end
     on_intel do
-      url "https://github.com/Ecuanexus/ecuafact-cli/releases/download/v1.1.1/ecuafact-1.1.1-osx-x64.tar.gz"
-      sha256 "c77210a4ab2a2543e6e4fdbe83348a7fd8abf009e6ed1e8dd398267a97b382aa"
+      url "https://github.com/Ecuanexus/ecuafact-cli/releases/download/v1.1.2/ecuafact-1.1.2-osx-x64.tar.gz"
+      sha256 "39d4594a2fcc3f8dde6139b88823e8101165f661c4ae3cf2d2400b1a518b58e1"
     end
   end
 
   on_linux do
     on_arm do
-      url "https://github.com/Ecuanexus/ecuafact-cli/releases/download/v1.1.1/ecuafact-1.1.1-linux-arm64.tar.gz"
-      sha256 "f46fac1f300adee61b542852c12a4f27b016d70fcea95b11e019651fc005b953"
+      url "https://github.com/Ecuanexus/ecuafact-cli/releases/download/v1.1.2/ecuafact-1.1.2-linux-arm64.tar.gz"
+      sha256 "d6e24e0cb5389ee20770ab4149d3c3c169a918129d817b86e956c6584495404f"
     end
     on_intel do
-      url "https://github.com/Ecuanexus/ecuafact-cli/releases/download/v1.1.1/ecuafact-1.1.1-linux-x64.tar.gz"
-      sha256 "f4076f9586dede6b864a7e1500a30cb909023cc0754dfd4d5ee6262c111f2e13"
+      url "https://github.com/Ecuanexus/ecuafact-cli/releases/download/v1.1.2/ecuafact-1.1.2-linux-x64.tar.gz"
+      sha256 "4eee8a474abc5d356f30562c5f6d308038b70fa2dd2cbc14636a11672115d9bb"
     end
   end
 
